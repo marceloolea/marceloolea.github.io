@@ -112,7 +112,7 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
   box-shadow: var(--shadow);
 }
 .hero-photo img {
-  width: 100%; height: 100%; object-fit: cover; object-position: center 20%;
+  width: 100%; height: 100%; object-fit: cover; object-position: center 50%;
   border-radius: 50%; border: 4px solid var(--bg);
 }
 .hero-photo-fallback {
@@ -209,17 +209,57 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 
 .badge-list { display: flex; flex-wrap: wrap; gap: 10px; }
 .badge {
+  position: relative;
   display: inline-flex; align-items: center; gap: 6px;
   padding: 6px 12px; border-radius: 999px;
   background: rgba(45, 212, 191, 0.08); color: var(--accent);
   border: 1px solid rgba(45, 212, 191, 0.25);
-  font-size: 0.85rem; font-weight: 500; cursor: default;
+  font-size: 0.85rem; font-weight: 500; cursor: help;
   transition: background var(--transition), transform var(--transition);
 }
-.badge:hover { background: rgba(45, 212, 191, 0.16); transform: translateY(-2px); }
-.badge-success { background: rgba(34, 197, 94, 0.10); color: var(--success); border-color: rgba(34, 197, 94, 0.3); }
-.badge-warn { background: rgba(245, 158, 11, 0.10); color: var(--warn); border-color: rgba(245, 158, 11, 0.3); }
+.badge:hover, .badge:focus-visible { background: rgba(45, 212, 191, 0.16); transform: translateY(-2px); }
+.badge-success { background: rgba(34, 197, 94, 0.10); color: var(--success); border-color: rgba(34, 197, 94, 0.3); cursor: default; }
+.badge-warn { background: rgba(245, 158, 11, 0.10); color: var(--warn); border-color: rgba(245, 158, 11, 0.3); cursor: default; }
+
+/* Custom tooltip for skill badges */
+.badge[data-tip]::after {
+  content: attr(data-tip);
+  position: absolute; bottom: calc(100% + 10px); left: 50%; transform: translateX(-50%) translateY(4px);
+  background: #0f0f0f; color: var(--text); border: 1px solid var(--border);
+  padding: 8px 12px; border-radius: 8px;
+  font-size: 0.78rem; font-weight: 400; white-space: nowrap;
+  box-shadow: var(--shadow); pointer-events: none;
+  opacity: 0; transition: opacity 180ms ease, transform 180ms ease;
+  z-index: 10;
+}
+.badge[data-tip]::before {
+  content: ""; position: absolute; bottom: calc(100% + 4px); left: 50%; transform: translateX(-50%);
+  border: 6px solid transparent; border-top-color: #0f0f0f;
+  opacity: 0; transition: opacity 180ms ease;
+  pointer-events: none; z-index: 10;
+}
+.badge[data-tip]:hover::after,
+.badge[data-tip]:focus-visible::after { opacity: 1; transform: translateX(-50%) translateY(0); }
+.badge[data-tip]:hover::before,
+.badge[data-tip]:focus-visible::before { opacity: 1; }
+
 .skills-note { color: var(--text-muted); font-size: 0.82rem; margin-top: 14px; }
+
+/* Demo credentials block inside project card */
+.project-demo {
+  display: flex; align-items: center; gap: 10px; flex-wrap: wrap;
+  background: rgba(45, 212, 191, 0.06);
+  border: 1px dashed rgba(45, 212, 191, 0.35);
+  border-radius: var(--radius-sm);
+  padding: 10px 12px; margin: 0;
+  font-size: 0.85rem; color: var(--text-muted);
+}
+.project-demo strong { color: var(--accent); font-weight: 600; }
+.project-demo code {
+  background: rgba(255,255,255,0.05); color: var(--text);
+  padding: 2px 8px; border-radius: 6px;
+  font-size: 0.82rem; font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+}
 
 /* --------- Projects --------- */
 .projects-grid {
