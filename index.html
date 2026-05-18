@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="CV web de Marcelo Olea - Profesor de Matemática y Computación, Analista Programador en formación. Desarrollo Full Stack con Node.js, Express, Supabase." />
+  <meta name="author" content="Marcelo Antonio Olea Peñaloza" />
+  <meta name="keywords" content="Marcelo Olea, CV, desarrollador, full stack, Node.js, Express, Supabase, analista programador" />
+  <meta name="theme-color" content="#1a1a1a" />
+  <title>Marcelo Olea — Profesor & Desarrollador Full Stack</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='20' fill='%231a1a1a'/%3E%3Ctext x='50' y='65' font-family='Inter,sans-serif' font-size='52' font-weight='700' text-anchor='middle' fill='%232dd4bf'%3EM%3C/text%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#sobre-mi">Saltar al contenido</a>
+
+  <header class="navbar" id="navbar" aria-label="Navegación principal">
+    <div class="nav-container">
+      <a href="#hero" class="nav-logo" aria-label="Inicio">MO<span>.</span></a>
+      <button class="nav-toggle" id="navToggle" aria-label="Abrir menú" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav-menu" id="navMenu">
+        <a href="#sobre-mi" class="nav-link">Sobre mí</a>
+        <a href="#habilidades" class="nav-link">Habilidades</a>
+        <a href="#proyectos" class="nav-link">Proyectos</a>
+        <a href="#experiencia" class="nav-link">Experiencia</a>
+        <a href="#educacion" class="nav-link">Educación</a>
+        <a href="#soft-skills" class="nav-link">Soft Skills</a>
+        <a href="#contacto" class="nav-link nav-cta">Contacto</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="hero">
+      <div class="hero-inner">
+        <div class="hero-photo" aria-hidden="true">
+          <img src="assets/profile.jpg" alt="Foto de Marcelo Olea" onerror="this.replaceWith(Object.assign(document.createElement('span'),{className:'hero-photo-fallback',textContent:'MO'}))" />
+        </div>
+        <h1 class="hero-name">Marcelo Antonio Olea Peñaloza</h1>
+        <p class="hero-title">Profesor de Matemática y Computación</p>
+        <p class="hero-subtitle">Estudiante de Analista Programador — IP Santo Tomás</p>
+        <p class="hero-tagline">Transformando la educación en tecnología <span class="sep">|</span> Desarrollador Full Stack en formación</p>
+        <div class="hero-actions" role="group" aria-label="Vías de contacto">
+          <a class="btn btn-primary" href="mailto:oleap.marcelo@gmail.com" aria-label="Enviar correo">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6.5A2.5 2.5 0 0 1 5.5 4h13A2.5 2.5 0 0 1 21 6.5v11a2.5 2.5 0 0 1-2.5 2.5h-13A2.5 2.5 0 0 1 3 17.5v-11Zm2.2.5 6.8 5.1L18.8 7H5.2Zm13.8 1.4-6.3 4.7a1.5 1.5 0 0 1-1.8 0L4.6 8.4V17.5c0 .3.2.5.5.5h13.4c.3 0 .5-.2.5-.5V8.4Z"/></svg>
+            Email
+          </a>
+          <a class="btn" href="tel:+56966111881" aria-label="Llamar por teléfono">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1 11.4 11.4 0 0 0 .57 3.6 1 1 0 0 1-.25 1Z"/></svg>
+            +56 9 6611 1881
+          </a>
+          <a class="btn" href="https://www.linkedin.com/in/marcelo-olea/" target="_blank" rel="noopener" aria-label="Perfil de LinkedIn">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.98 3.5A2.5 2.5 0 1 1 5 8.5a2.5 2.5 0 0 1 0-5ZM3 9.5h4v11H3v-11Zm6.5 0h3.8v1.5h.05c.53-.95 1.83-1.95 3.77-1.95 4.03 0 4.78 2.5 4.78 5.74V20.5h-4v-4.9c0-1.17-.02-2.67-1.63-2.67-1.64 0-1.89 1.27-1.89 2.58V20.5h-4v-11Z"/></svg>
+            LinkedIn
+          </a>
+          <a class="btn" href="https://github.com/marceloolea" target="_blank" rel="noopener" aria-label="Perfil de GitHub">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.45-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.04 1.53 1.04.9 1.53 2.34 1.09 2.91.83.09-.65.35-1.1.63-1.35-2.22-.25-4.56-1.11-4.56-4.95 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.64 0 0 .84-.27 2.75 1.02a9.5 9.5 0 0 1 5 0c1.9-1.29 2.75-1.02 2.75-1.02.55 1.37.2 2.39.1 2.64.64.7 1.03 1.59 1.03 2.68 0 3.85-2.34 4.7-4.57 4.94.36.31.68.92.68 1.85v2.74c0 .27.18.58.69.48A10 10 0 0 0 12 2Z"/></svg>
+            GitHub
+          </a>
+        </div>
+      </div>
+      <a href="#sobre-mi" class="scroll-indicator" aria-label="Bajar a la siguiente sección">
+        <span class="mouse"><span class="wheel"></span></span>
+        <span class="scroll-text">Scroll</span>
+      </a>
+    </section>
+
+    <section class="section" id="sobre-mi" aria-labelledby="sobre-mi-title">
+      <div class="section-inner">
+        <h2 id="sobre-mi-title" class="section-title"><span class="section-num">01.</span> Sobre mí</h2>
+        <p class="about-text">
+          Profesor de Matemática en transición hacia el desarrollo de software, con vocación por el aprendizaje continuo
+          y pasión por crear soluciones web útiles. Combino la rigurosidad pedagógica con un enfoque práctico de
+          desarrollo Full Stack, aplicando habilidades transferibles como la resolución estructurada de problemas y la
+          comunicación técnica clara. Actualmente curso Analista Programador en IP Santo Tomás y construyo proyectos
+          reales con Node.js, Express y Supabase.
+        </p>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="habilidades" aria-labelledby="habilidades-title">
+      <div class="section-inner">
+        <h2 id="habilidades-title" class="section-title"><span class="section-num">02.</span> Habilidades Técnicas</h2>
+        <div class="skills-grid">
+          <div class="skills-card">
+            <h3 class="skills-card-title">Lenguajes</h3>
+            <ul class="skill-list" id="skill-list-langs">
+              <li data-level="70"><div class="skill-head"><span>JavaScript</span><span class="skill-tag">Intermedio · 70%</span></div><div class="bar"><div class="bar-fill" style="--w:70%"></div></div><p class="skill-note">ES6+, DOM, async/await, fetch.</p></li>
+              <li data-level="65"><div class="skill-head"><span>Node.js</span><span class="skill-tag">Intermedio · 65%</span></div><div class="bar"><div class="bar-fill" style="--w:65%"></div></div><p class="skill-note">APIs REST, middleware, módulos.</p></li>
+              <li data-level="70"><div class="skill-head"><span>HTML5 / CSS3</span><span class="skill-tag">Intermedio · 70%</span></div><div class="bar"><div class="bar-fill" style="--w:70%"></div></div><p class="skill-note">Semántica, Flexbox, Grid, responsive.</p></li>
+              <li data-level="60"><div class="skill-head"><span>SQL / PostgreSQL</span><span class="skill-tag">Intermedio · 60%</span></div><div class="bar"><div class="bar-fill" style="--w:60%"></div></div><p class="skill-note">Consultas, joins, índices, Supabase.</p></li>
+              <li data-level="50"><div class="skill-head"><span>Python</span><span class="skill-tag">Básico-Intermedio · 50%</span></div><div class="bar"><div class="bar-fill" style="--w:50%"></div></div><p class="skill-note">Scripting y data con Streamlit.</p></li>
+              <li data-level="40"><div class="skill-head"><span>TypeScript</span><span class="skill-tag">Básico · 40%</span></div><div class="bar"><div class="bar-fill" style="--w:40%"></div></div><p class="skill-note">Tipado básico sobre JS.</p></li>
+              <li data-level="35"><div class="skill-head"><span>PHP</span><span class="skill-tag">Básico · 35%</span></div><div class="bar"><div class="bar-fill" style="--w:35%"></div></div><p class="skill-note">Fundamentos backend con XAMPP.</p></li>
+            </ul>
+          </div>
+          <div class="skills-card">
+            <h3 class="skills-card-title">Frameworks &amp; Herramientas</h3>
+            <ul class="badge-list">
+              <li class="badge" title="Framework backend minimalista para Node.js">Express.js</li>
+              <li class="badge" title="Backend-as-a-Service con PostgreSQL y Auth">Supabase</li>
+              <li class="badge" title="Control de versiones y colaboración">Git / GitHub</li>
+              <li class="badge" title="Plataforma de despliegue cloud">Railway</li>
+              <li class="badge" title="Apps de datos en Python">Streamlit</li>
+              <li class="badge" title="Editor principal de desarrollo">VS Code</li>
+              <li class="badge" title="Entorno local Apache + MySQL + PHP">XAMPP</li>
+            </ul>
+            <p class="skills-note">Pasa el cursor sobre cada herramienta para ver una breve descripción de uso.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="proyectos" aria-labelledby="proyectos-title">
+      <div class="section-inner">
+        <h2 id="proyectos-title" class="section-title"><span class="section-num">03.</span> Proyectos</h2>
+        <div class="projects-grid">
+          <article class="project-card">
+            <div class="project-head">
+              <h3 class="project-title">Nikolito — Buscador de Datos</h3>
+              <span class="badge badge-success">Producción</span>
+            </div>
+            <p class="project-desc">Aplicación web para búsqueda eficiente en una base de datos con más de 68.000 registros.</p>
+            <ul class="project-features">
+              <li>Autenticación con límite de intentos</li>
+              <li>Búsqueda multi-campo optimizada</li>
+              <li>Diseño responsive</li>
+              <li>Despliegue cloud continuo</li>
+            </ul>
+            <ul class="tech-list">
+              <li>Node.js</li><li>Express</li><li>Supabase</li><li>PostgreSQL</li><li>Vercel</li>
+            </ul>
+            <div class="project-actions">
+              <a class="btn btn-primary" href="https://proyecto-nikolito-buscador.vercel.app/" target="_blank" rel="noopener">Ver en vivo →</a>
+              <a class="btn btn-outline" href="https://github.com/marceloolea/buscador" target="_blank" rel="noopener">Ver código →</a>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-head">
+              <h3 class="project-title">Motor de Reservas</h3>
+              <span class="badge badge-warn">En desarrollo</span>
+            </div>
+            <p class="project-desc">Sistema de gestión y reserva de horas orientado a profesionales de psicología y educación.</p>
+            <ul class="project-features">
+              <li>Autenticación de usuarios</li>
+              <li>CRUD de reservas</li>
+              <li>Panel administrativo</li>
+              <li>Gestión de horarios</li>
+            </ul>
+            <ul class="tech-list">
+              <li>Node.js</li><li>Express</li><li>Supabase</li><li>PostgreSQL</li>
+            </ul>
+            <div class="project-actions">
+              <span class="btn btn-outline" aria-disabled="true" style="opacity:.6;cursor:not-allowed">Repositorio próximamente</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="experiencia" aria-labelledby="experiencia-title">
+      <div class="section-inner">
+        <h2 id="experiencia-title" class="section-title"><span class="section-num">04.</span> Experiencia</h2>
+        <ol class="timeline">
+          <li class="timeline-item">
+            <h3 class="timeline-title">Desarrollo de Proyecto Tecnológico — Nikolito</h3>
+            <p class="timeline-role">Desarrollador Full Stack</p>
+            <ul class="timeline-list">
+              <li>Diseño y desarrollo full stack de la aplicación.</li>
+              <li>Implementación de autenticación con control de intentos.</li>
+              <li>Optimización de consultas y despliegue en Railway.</li>
+            </ul>
+          </li>
+          <li class="timeline-item">
+            <h3 class="timeline-title">Profesor de Matemática</h3>
+            <p class="timeline-role">Competencias transferibles a TI</p>
+            <ul class="timeline-list">
+              <li>Comunicación técnica clara con audiencias diversas.</li>
+              <li>Resolución estructurada de problemas.</li>
+              <li>Liderazgo y gestión de grupos.</li>
+              <li>Planificación, adaptabilidad y mejora continua.</li>
+            </ul>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section" id="educacion" aria-labelledby="educacion-title">
+      <div class="section-inner">
+        <h2 id="educacion-title" class="section-title"><span class="section-num">05.</span> Educación</h2>
+        <div class="edu-grid">
+          <article class="edu-card">
+            <h3 class="edu-title">Analista Programador</h3>
+            <p class="edu-org">IP Santo Tomás</p>
+            <span class="badge badge-warn">En curso</span>
+          </article>
+          <article class="edu-card">
+            <h3 class="edu-title">Pedagogía en Matemática y Computación</h3>
+            <p class="edu-org">Formación inicial docente</p>
+            <span class="badge badge-success">Finalizada</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="soft-skills" aria-labelledby="soft-title">
+      <div class="section-inner">
+        <h2 id="soft-title" class="section-title"><span class="section-num">06.</span> Soft Skills</h2>
+        <ul class="soft-grid">
+          <li class="soft-card"><span class="soft-icon" aria-hidden="true">💬</span><span>Comunicación efectiva</span></li>
+          <li class="soft-card"><span class="soft-icon" aria-hidden="true">🧩</span><span>Resolución de problemas</span></li>
+          <li class="soft-card"><span class="soft-icon" aria-hidden="true">🎯</span><span>Liderazgo</span></li>
+          <li class="soft-card"><span class="soft-icon" aria-hidden="true">🤝</span><span>Trabajo en equipo</span></li>
+          <li class="soft-card"><span class="soft-icon" aria-hidden="true">🌱</span><span>Adaptabilidad</span></li>
+          <li class="soft-card"><span class="soft-icon" aria-hidden="true">📊</span><span>Pensamiento analítico</span></li>
+          <li class="soft-card"><span class="soft-icon" aria-hidden="true">🗓️</span><span>Planificación</span></li>
+          <li class="soft-card"><span class="soft-icon" aria-hidden="true">👥</span><span>Gestión de grupos</span></li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer" id="contacto">
+    <div class="footer-inner">
+      <p class="footer-quote">"La mejor forma de predecir el futuro es construirlo, línea a línea."</p>
+      <a class="btn btn-primary btn-large" href="mailto:oleap.marcelo@gmail.com">Contáctame</a>
+      <ul class="footer-social" aria-label="Redes sociales">
+        <li><a href="mailto:oleap.marcelo@gmail.com" aria-label="Email">Email</a></li>
+        <li><a href="tel:+56966111881" aria-label="Teléfono">Teléfono</a></li>
+        <li><a href="https://www.linkedin.com/in/marcelo-olea/" target="_blank" rel="noopener">LinkedIn</a></li>
+        <li><a href="https://github.com/marceloolea" target="_blank" rel="noopener">GitHub</a></li>
+      </ul>
+      <p class="footer-copy">© <span id="year"></span> Marcelo Olea. Todos los derechos reservados.</p>
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
