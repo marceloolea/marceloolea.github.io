@@ -308,7 +308,20 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
   content: ""; position: absolute; left: -23px; top: 24px; width: 12px; height: 12px;
   border-radius: 50%; background: var(--accent); box-shadow: 0 0 0 4px rgba(45,212,191,0.15);
 }
-.timeline-title { margin: 0 0 4px; font-size: 1.05rem; }
+.timeline-head {
+  display: flex; align-items: center; justify-content: space-between;
+  gap: 12px; flex-wrap: wrap; margin: 0 0 4px;
+}
+.timeline-title { margin: 0; font-size: 1.05rem; }
+.timeline-date {
+  display: inline-flex; align-items: center; gap: 6px;
+  font-size: 0.78rem; font-weight: 500; color: var(--accent);
+  background: rgba(45, 212, 191, 0.08);
+  border: 1px solid rgba(45, 212, 191, 0.25);
+  padding: 4px 10px; border-radius: 999px;
+  white-space: nowrap;
+}
+.timeline-date::before { content: "📅"; font-size: 0.85rem; }
 .timeline-role { color: var(--accent); margin: 0 0 10px; font-size: 0.9rem; font-weight: 500; }
 .timeline-list { display: flex; flex-direction: column; gap: 6px; color: var(--text-muted); font-size: 0.93rem; }
 .timeline-list li { position: relative; padding-left: 16px; }
